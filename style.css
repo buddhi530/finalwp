@@ -12,6 +12,8 @@ body {
 
 /* NAVIGATION  */
 nav {
+  position: sticky;
+  top: 0;
   background: #2c1a0e;
   display: flex;
   align-items: center;
